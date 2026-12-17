@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#101b2a">
+  <title>Privacy Policy — Sightloom</title>
+  <style>
+    :root{color-scheme:light;--ink:#18283a;--muted:#526477;--line:#dce4eb;--paper:#f4f7fa;--accent:#246b83}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:850px;margin:40px auto;padding:40px 46px;background:#fff;border:1px solid var(--line);border-radius:18px}
+    h1,h2{line-height:1.2;color:#132337}h1{font-size:2rem;margin:0 0 8px}h2{font-size:1.2rem;margin:30px 0 8px}
+    p,li{color:var(--muted)}a{color:var(--accent);overflow-wrap:anywhere}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem}
+    .meta{font-size:.9rem;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:24px}
+    .notice{padding:14px 16px;background:#fff7e8;border-left:4px solid #b7791f;border-radius:6px;color:#674b20}
+    footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+    @media(max-width:600px){main{margin:0;padding:26px 20px;border:0;border-radius:0}h1{font-size:1.7rem}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Sightloom · Privacy</div>
+  <h1>Privacy Policy</h1>
+  <div class="meta">Effective date: 17 December 2026 · App version covered: 0.5.0 · Package: org.sightloom.learn</div>
+
+  <p>This policy explains how the Sightloom Android application handles information when you use it. Sightloom is a free, ad-free, offline-first celestial-navigation learning and reference app. Core calculations and bundled learning resources are designed to work without an internet connection.</p>
+
+  <h2>1. Publisher and privacy contact</h2>
+  <p>App: <strong>Sightloom</strong>. Publisher name: <strong>NAVYRIX</strong> (as displayed in the Google Play developer account).</p>
+  <p>Privacy questions and requests: <strong>R.Navyrix@gmail.com</strong>. This contact must be monitored by the publisher.</p>
+
+  <h2>2. Information you enter or save</h2>
+  <p>Depending on the features you choose to use, Sightloom stores information locally on your device, including app preferences, selected observer coordinates and time settings, and journal or worksheet entries you choose to save. These records support the app's calculations and let you resume your work.</p>
+  <p>The local journal is encrypted using AES-GCM with a key held by Android Keystore. Other app preferences and cached public-data responses are stored in app-private storage. The app disables Android cloud backup for its app data.</p>
+
+  <h2>3. Location</h2>
+  <p>If you choose a GPS-dependent feature, Sightloom requests Android location permission and reads the device's approximate or precise location, depending on the permission you grant and the location available from Android. Location is used to set or update your observer position for sky calculations and related navigation-learning features. Location access is initiated by your use of that feature; manual coordinate entry remains available if you deny permission. Sightloom does not send your GPS coordinates or saved observer position to its public astronomy data providers.</p>
+  <p>You can revoke location permission at any time in Android Settings. Revoking it prevents GPS-based features from obtaining new fixes but does not remove coordinates you previously chose to save; use the app's local-data erase control for that.</p>
+
+  <h2>4. Camera and device sensors</h2>
+  <p>When you open Star Finder Camera, Sightloom uses the device camera to show a live preview and overlay a calculated sky view. The camera preview is processed for this feature on the device; Sightloom does not record or upload camera photographs or video as part of Star Finder Camera.</p>
+  <p>The app also reads device orientation and related sensor information while relevant instrument or camera features are in use, to orient the sky overlay and support device-based observations. These readings are used within the app and are not sent to Sightloom servers.</p>
+  <p>You can deny or revoke camera permission in Android Settings. The camera feature will then be unavailable; other app features remain available.</p>
+
+  <h2>5. Internet and third-party astronomy providers</h2>
+  <p>Internet access is optional. When you refresh online astronomy information, Sightloom makes direct HTTPS requests to public third-party data services, including:</p>
+  <ul>
+    <li>IERS Earth-orientation data distributed through the US Naval Observatory endpoint;</li>
+    <li>US Naval Observatory (USNO) Moon-phase data; and</li>
+    <li>NASA/JPL small-body close-approach data.</li>
+  </ul>
+  <p>These requests use public date or catalogue query parameters. The inspected launch implementation does not include your saved journal entries or GPS-derived observer coordinates in these astronomy requests. The provider and your internet/network operator may nevertheless receive ordinary connection information, such as your IP address, request time, user-agent and requested endpoint, and may process it under their own privacy policies and terms.</p>
+  <p>Downloaded public data may be cached in app-private storage for later display. Bundled data and cached information provide offline fallback. Sightloom does not operate a cloud account service or application backend for this launch edition.</p>
+
+  <h2>6. Vessel receiver connections</h2>
+  <p>If you choose to use the receiver feature, you enter a private network IP address and port for a receiver on a network you control or trust. Sightloom uses that address to receive navigation sentences locally. The receiver connection is not a Sightloom-operated cloud service. The receiver and network administrator may have their own data practices.</p>
+
+  <h2>7. Sharing and exported files</h2>
+  <p>When you explicitly export a worksheet or journal report to PDF, Android presents the available save or share destination. The destination you choose receives the exported information. Files saved or shared outside Sightloom are governed by the destination app or service's policies. Sightloom does not automatically upload your journal or PDFs to a cloud service.</p>
+
+  <h2>8. Advertising, analytics and accounts</h2>
+  <p>The 0.5.0 offline launch edition does not include advertising, advertising SDKs, in-app purchases, subscriptions, user registration, login, an analytics account, cloud journal storage or cloud backup. Sightloom does not sell personal information.</p>
+
+  <h2>9. Retention and deletion</h2>
+  <p>Information saved by Sightloom remains in the app's private storage until you erase local app data, remove individual records where the app provides that option, or uninstall the app. Use <strong>Settings → Offline data and backup</strong> and the app's local-data erase control to clear saved journal and preference data. Uninstalling the app removes its private app data under normal Android behavior. PDF files that you exported to another location are separate and must be deleted from that location by you.</p>
+  <p>Because this launch edition does not create user accounts, it does not maintain account profiles or server-side account records and there is no account deletion workflow.</p>
+
+  <h2>10. Security</h2>
+  <p>Sightloom uses Android app-private storage, Android Keystore-backed encryption for the local journal, and HTTPS for its online astronomy requests. No method of storage or transmission is completely risk-free. Keep your device protected with its screen lock and install Android security updates.</p>
+
+  <h2>11. Children</h2>
+  <p>Sightloom is a general celestial-navigation learning and reference tool and is not designed specifically for children. The publisher does not knowingly collect personal information from children through a Sightloom account or server service; this launch edition has no account system.</p>
+
+  <h2>12. Changes to this policy</h2>
+  <p>This policy may be updated when app functionality, data practices or legal requirements change. The current version and effective date will be published at this page. Material changes will be reflected in the app and/or its store listing where appropriate.</p>
+
+  <h2>13. Contact</h2>
+  <p>For privacy questions, requests or complaints, contact the publisher at <strong>R.Navyrix@gmail.com</strong>.</p>
+
+  <footer>
+    <p><strong>Sightloom</strong> · NAVYRIX · Version 0.5.0</p>
+    <p>Sightloom is a learning and reference tool, not a substitute for approved nautical charts, official almanacs, qualified navigation practice or onboard navigation equipment.</p>
+  </footer>
+</main>
+</body>
+</html>
