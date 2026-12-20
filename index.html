@@ -24,7 +24,7 @@
 <main>
   <div class="eyebrow">Sightloom · Privacy</div>
   <h1>Privacy Policy</h1>
-  <div class="meta">Effective date: 17 December 2026 · App version covered: 0.5.0 · Package: org.sightloom.learn</div>
+  <div class="meta">Effective date: 20 December 2026 · App version covered: 1.0.1 · Package: org.sightloom.learn</div>
 
   <p>This policy explains how the Sightloom Android application handles information when you use it. Sightloom is a free, ad-free, offline-first celestial-navigation learning and reference app. Core calculations and bundled learning resources are designed to work without an internet connection.</p>
 
@@ -37,7 +37,8 @@
   <p>The local journal is encrypted using AES-GCM with a key held by Android Keystore. Other app preferences and cached public-data responses are stored in app-private storage. The app disables Android cloud backup for its app data.</p>
 
   <h2>3. Location</h2>
-  <p>If you choose a GPS-dependent feature, Sightloom requests Android location permission and reads the device's approximate or precise location, depending on the permission you grant and the location available from Android. Location is used to set or update your observer position for sky calculations and related navigation-learning features. Location access is initiated by your use of that feature; manual coordinate entry remains available if you deny permission. Sightloom does not send your GPS coordinates or saved observer position to its public astronomy data providers.</p>
+  <p>If you choose a GPS-dependent feature, Sightloom requests Android location permission and reads the device's approximate or precise location, depending on the permission you grant and the location available from Android. Location is used to set or update your observer position for sky calculations and related navigation-learning features. Location access is initiated by your use of that feature; manual coordinate entry remains available if you deny permission.</p>
+  <p><strong>Optional weather:</strong> Weather is OFF until you explicitly enable it in Settings and accept a separate disclosure. If enabled, Sightloom sends the current observer latitude and longitude over HTTPS to Open-Meteo to retrieve current weather conditions. This applies whether the observer position came from GPS or manual entry. Open-Meteo may process the request IP address and coordinates in its server logs under its own terms and privacy policy. You can disable weather at any time; doing so stops future weather requests and clears the cached weather response and its associated coordinates from Sightloom's local state. Weather is not used in navigation calculations and is unavailable offline except for the last cached response.</p>
   <p>You can revoke location permission at any time in Android Settings. Revoking it prevents GPS-based features from obtaining new fixes but does not remove coordinates you previously chose to save; use the app's local-data erase control for that.</p>
 
   <h2>4. Camera and device sensors</h2>
@@ -52,8 +53,9 @@
     <li>US Naval Observatory (USNO) Moon-phase data; and</li>
     <li>NASA/JPL small-body close-approach data.</li>
   </ul>
-  <p>These requests use public date or catalogue query parameters. The inspected launch implementation does not include your saved journal entries or GPS-derived observer coordinates in these astronomy requests. The provider and your internet/network operator may nevertheless receive ordinary connection information, such as your IP address, request time, user-agent and requested endpoint, and may process it under their own privacy policies and terms.</p>
-  <p>Downloaded public data may be cached in app-private storage for later display. Bundled data and cached information provide offline fallback. Sightloom does not operate a cloud account service or application backend for this launch edition.</p>
+  <p>These astronomy requests use public date or catalogue query parameters and do not include your saved journal entries or GPS-derived observer coordinates. The separate optional Open-Meteo weather request does include the observer latitude and longitude, but only after the explicit opt-in described in the Location section above. Open-Meteo may process the request IP address and requested coordinates in its server logs. All providers and your internet/network operator may receive ordinary connection information, such as your IP address, request time, user-agent and requested endpoint, and may process it under their own privacy policies and terms.</p>
+  <p>Open-Meteo's free API is available for non-commercial use only, subject to its usage limits and the Creative Commons Attribution 4.0 (CC BY 4.0) data licence. Sightloom displays an attribution link alongside weather information. If Sightloom's distribution or operation becomes commercial, this free API must no longer be used unless the provider grants the required commercial licence. See <a href="https://open-meteo.com/en/terms">Open-Meteo Terms</a> and <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  <p>Downloaded public data may be cached in app-private storage for later display. Optional weather is refreshed only when the Home screen is opened and the cached response is missing, older than 90 minutes, or the observer position has changed materially. Sightloom does not poll weather in the background. Disabling weather clears its cached response and associated coordinates. Bundled data and cached information provide offline fallback. Sightloom does not operate a cloud account service or application backend for this launch edition.</p>
 
   <h2>6. Vessel receiver connections</h2>
   <p>If you choose to use the receiver feature, you enter a private network IP address and port for a receiver on a network you control or trust. Sightloom uses that address to receive navigation sentences locally. The receiver connection is not a Sightloom-operated cloud service. The receiver and network administrator may have their own data practices.</p>
@@ -81,7 +83,7 @@
   <p>For privacy questions, requests or complaints, contact the publisher at <strong>R.Navyrix@gmail.com</strong>.</p>
 
   <footer>
-    <p><strong>Sightloom</strong> · NAVYRIX · Version 0.5.0</p>
+    <p><strong>Sightloom</strong> · NAVYRIX · Version 1.0.1</p>
     <p>Sightloom is a learning and reference tool, not a substitute for approved nautical charts, official almanacs, qualified navigation practice or onboard navigation equipment.</p>
   </footer>
 </main>
