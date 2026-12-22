@@ -24,9 +24,9 @@
 <main>
   <div class="eyebrow">Sightloom · Privacy</div>
   <h1>Privacy Policy</h1>
-  <div class="meta">Effective date: 20 December 2026 · App version covered: 1.0.1 · Package: org.sightloom.learn</div>
+  <div class="meta">Effective date: 22 December 2026 · App version covered: 1.2.1 · Package: org.sightloom.learn</div>
 
-  <p>This policy explains how the Sightloom Android application handles information when you use it. Sightloom is a free, ad-free, offline-first celestial-navigation learning and reference app. Core calculations and bundled learning resources are designed to work without an internet connection.</p>
+  <p>This policy explains how the Sightloom Android application handles information when you use it. Sightloom is a free, offline-first celestial-navigation learning and reference app. Core calculations and bundled learning resources are designed to work without an internet connection.</p>
 
   <h2>1. Publisher and privacy contact</h2>
   <p>App: <strong>Sightloom</strong>. Publisher name: <strong>NAVYRIX</strong> (as displayed in the Google Play developer account).</p>
@@ -57,6 +57,7 @@
   <p><strong>Weather data source and licence:</strong> Forecasts are supplied by the Norwegian Meteorological Institute (MET Norway), Locationforecast 2.0. MET Norway data are available under Creative Commons Attribution 4.0 International (CC BY 4.0), subject to the provider's <a href="https://api.met.no/doc/TermsOfService">Terms of Service</a> and any product-specific restrictions. Sightloom credits the source as “Data from MET Norway” and links to the source and licence. Sightloom may format and derive displayed values; those derived presentations are not endorsed by MET Norway. See <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway Locationforecast</a>, <a href="https://api.met.no/doc/TermsOfService">MET Norway Terms of Service</a>, <a href="https://api.met.no/doc/License">MET Norway licensing</a> and <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
   <p>Downloaded public data may be cached in app-private storage for later display. MET Norway's Locationforecast data outside the Nordic region is updated every six hours; identical requests must not be repeated more often than every three hours. Sightloom applies a stricter six-hour minimum between requests globally across observer positions. The app honours the provider's Expires and Last-Modified response headers and reuses a conditional validator only for the exact same four-decimal API coordinate pair. Weather requests are made only while Sightloom is in use; there is no background polling. Coordinates are truncated to four decimal places to support provider-side caching. Disabling weather clears the local forecast, observer coordinates and provider cache validators. A local cooldown timestamp is retained without coordinates so quickly toggling the feature cannot bypass MET Norway request limits. Bundled data and cached information provide offline fallback. Sightloom makes low-volume direct mobile-app requests to MET Norway; the provider recommends a proxy for stronger IP privacy and requires a caching proxy if total application traffic approaches 20 requests per second. Sightloom does not operate a weather proxy or application backend for this launch edition. MET Norway provides no delivery guarantee or service-level agreement (SLA).</p>
 
+  <p><strong>Navyrix Bot</strong> searches its built-in references on your device. If it cannot find a reliable match and you agree to an online search, it sends your typed question to Wikipedia. Wikipedia also receives connection information such as your IP address. You can decline the search and keep using the local references.</p>
   <h2>6. Vessel receiver connections</h2>
   <p>If you choose to use the receiver feature, you enter a private network IP address and port for a receiver on a network you control or trust. Sightloom uses that address to receive navigation sentences locally. The receiver connection is not a Sightloom-operated cloud service. The receiver and network administrator may have their own data practices.</p>
 
@@ -65,7 +66,8 @@
   <p>You can also create a password-protected local backup containing your journal, saved calculations, voyage records and app settings. The backup is encrypted on your device and written only to the file location you choose through Android's file picker; Sightloom does not upload it to a cloud service. You need the password to restore it. Sightloom does not store or recover that password. Anyone who obtains the backup file and its password may be able to read the backed-up information. Keep the backup and password safe.</p>
 
   <h2>8. Advertising, analytics and accounts</h2>
-  <p>The 1.0.1 offline launch edition does not include advertising, advertising SDKs, in-app purchases, subscriptions, user registration, login, an analytics account, cloud journal storage or cloud backup. Sightloom does not sell personal information.</p>
+  <p>Version 1.2.1 supports optional Google AdMob ads when online. Google’s Mobile Ads SDK may collect and share IP addresses, device identifiers, app interactions and diagnostic information for advertising, analytics and fraud prevention. Google’s User Messaging Platform helps manage consent choices. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
+  <p>You can use the core learning tools without a Sightloom account. Journal entries stay on your device unless you choose to export or back them up.</p>
 
   <h2>9. Retention and deletion</h2>
   <p>Information saved by Sightloom remains in the app's private storage until you erase local app data, remove individual records where the app provides that option, or uninstall the app. Use <strong>Settings → Offline data and backup</strong> and the app's local-data erase control to clear saved journal and preference data. Uninstalling the app removes its private app data under normal Android behavior. PDF files that you exported to another location are separate and must be deleted from that location by you.</p>
@@ -84,7 +86,7 @@
   <p>For privacy questions, requests or complaints, contact the publisher at <strong>R.Navyrix@gmail.com</strong>.</p>
 
   <footer>
-    <p><strong>Sightloom</strong> · NAVYRIX · Version 1.0.1</p>
+    <p><strong>Sightloom</strong> · NAVYRIX · Version 1.2.1</p>
     <p>Sightloom is a learning and reference tool, not a substitute for approved nautical charts, official almanacs, qualified navigation practice or onboard navigation equipment.</p>
   </footer>
 </main>
