@@ -24,7 +24,7 @@
 <main>
   <div class="eyebrow">Sightloom · Privacy</div>
   <h1>Privacy Policy</h1>
-  <div class="meta">Effective date: 22 December 2026 · App version covered: 2.1.1 · Version code: 13 · Package: org.sightloom.learn</div>
+  <div class="meta">Effective date: 31 December 2026 · App version covered: 2.1.2 · Version code: 15 · Package: org.sightloom.learn</div>
 
   <p>This policy explains how the Sightloom Android application handles information when you use it. Sightloom is a free, offline-first celestial-navigation learning and reference app. Core calculations and bundled learning resources are designed to work without an internet connection.</p>
 
@@ -47,6 +47,8 @@
   <p>You can deny or revoke camera permission in Android Settings. The camera feature will then be unavailable; other app features remain available.</p>
 
   <h2>5. Internet and third-party astronomy providers</h2>
+  <p><strong>Offline map and satellite catalogues.</strong> After installation and updates, Sightloom automatically downloads a NASA world map and three CelesTrak satellite catalogues on an unmetered connection. Change this in More → Offline data. NASA receives your IP address and a request for the same global map for every user. CelesTrak receives your IP address, request time and catalogue names (stations, science and Starlink). Android schedules this work in the background. You can allow metered data, disable automatic downloads, or manually update a catalogue in Star Finder. Camera images, observer coordinates and search terms stay on your device. Sightloom saves each catalogue in private app storage for offline use and replaces it after a successful update. Clear app storage to remove it along with all other app data.</p>
+  <p>Star Finder calculates satellite passes on this device. Only ISS and Hubble support pass reminders and test alerts. When you set a reminder or request a two-minute test, Sightloom stores the satellite name and number, alert times and delivery status locally. No coordinates are saved in the reminder. The in-app bar can work without Android notification permission. If enabled, Android may also show the name and time on the lock screen. Dismiss the bar to remove an alert, or cancel a scheduled pass under Layers → Satellites → Passes. Expired records are cleared when Sightloom next checks reminders. Track uses the saved orbit and your current observer settings. Tapping a notification alone does not turn on the camera.</p>
   <p>Internet access is optional. When you refresh online astronomy information, Sightloom makes direct HTTPS requests to public third-party data services, including:</p>
   <ul>
     <li>IERS Earth-orientation data distributed through the US Naval Observatory endpoint;</li>
@@ -66,12 +68,14 @@
   <p>You can also create a password-protected local backup containing your journal, saved calculations, voyage records and app settings. The backup is encrypted on your device and written only to the file location you choose through Android's file picker; Sightloom does not upload it to a cloud service. You need the password to restore it. Sightloom does not store or recover that password. Anyone who obtains the backup file and its password may be able to read the backed-up information. Keep the backup and password safe.</p>
 
   <h2>8. Advertising, analytics and accounts</h2>
-  <p>Version 2.1.1 supports optional Google AdMob ads when online. Google’s Mobile Ads SDK may collect and share IP addresses, device identifiers, app interactions and diagnostic information for advertising, analytics and fraud prevention. Google’s User Messaging Platform helps manage consent choices. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
-  <p>You can use the core learning tools without a Sightloom account. Journal entries stay on your device unless you choose to export or back them up.</p>
+  <p>Version 2.1.2 supports optional Google AdMob ads when online. Release builds use the publisher’s AdMob units. Debug builds use Google test units. Free screens may show a banner below navigation when space allows. Sky, Star Finder, Constellation Explorer and map views stay free of banners. At the end of a timed Star Finder session, you can choose to watch a rewarded video for five more minutes or leave the camera. Premium users do not see ads. Google’s Mobile Ads SDK may collect and share IP addresses, device identifiers, app interactions and diagnostic information for advertising, analytics and fraud prevention. Google’s User Messaging Platform helps manage consent choices. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
+  <p>Google Play processes optional Premium subscriptions and one-time Lifetime purchases. Google Play handles checkout, trial eligibility and promo code redemption. Enter codes in Google Play. Sightloom does not collect promo codes or payment card details. When you open or return to the app, or choose Restore purchases, Sightloom checks Google Play for active purchases. It verifies signed purchase details on your device and sends purchase tokens to Google Play to acknowledge completed purchases. Prices come from Google Play, independently of your GPS position. You can use the core learning tools without a Sightloom account. Journal entries stay on your device unless you choose to export or back them up.</p>
+
+  <p>The optional profile email is stored in your encrypted journal and included in encrypted backups. You can clear it in Edit profile. Existing backups retain their copies. If Verify Lifetime is available and you use it, Firebase Authentication receives your email and password. Sightloom uses the sign-in token to check your grant in Cloud Firestore. The app does not store your password. The encrypted grant is excluded from backups and cleared when you change the email.</p>
 
   <h2>9. Retention and deletion</h2>
   <p>Information saved by Sightloom remains in the app's private storage until you erase local app data, remove individual records where the app provides that option, or uninstall the app. Use <strong>Settings → Offline data and backup</strong> and the app's local-data erase control to clear saved journal and preference data. Uninstalling the app removes its private app data under normal Android behavior. PDF files that you exported to another location are separate and must be deleted from that location by you.</p>
-  <p>Because this launch edition does not create user accounts, it does not maintain account profiles or server-side account records and there is no account deletion workflow.</p>
+  <p>Clearing local data does not cancel a Google Play subscription. Manage or cancel your subscription in Google Play.</p>
 
   <h2>10. Security</h2>
   <p>Sightloom uses Android app-private storage, Android Keystore-backed encryption for the local journal, password-based AES-GCM encryption for exported backup files, and HTTPS for its online astronomy requests. No method of storage or transmission is completely risk-free. Keep your device protected with its screen lock and install Android security updates.</p>
@@ -86,7 +90,7 @@
   <p>For privacy questions, requests or complaints, contact the publisher at <strong>R.Navyrix@gmail.com</strong>.</p>
 
   <footer>
-    <p><strong>Sightloom</strong> · NAVYRIX · Version 2.1.1 · Code 13</p>
+    <p><strong>Sightloom</strong> · NAVYRIX · Version 2.1.2 · Code 15</p>
     <p>Sightloom is a learning and reference tool, not a substitute for approved nautical charts, official almanacs, qualified navigation practice or onboard navigation equipment.</p>
   </footer>
 </main>
